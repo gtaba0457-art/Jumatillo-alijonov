@@ -1,0 +1,409 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jumatillo | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #080b16;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        header {
+            width: 100%;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #0d1222;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid #202943;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #a78bfa;
+        }
+
+        nav {
+            display: flex;
+            gap: 22px;
+            align-items: center;
+        }
+
+        nav a {
+            color: #d1d5db;
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #a78bfa;
+        }
+
+        .language {
+            background: #7c3aed;
+            color: white;
+            border: none;
+            padding: 9px 15px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .hero h1 {
+            font-size: clamp(40px, 7vw, 72px);
+            margin-bottom: 15px;
+        }
+
+        .hero h1 span {
+            color: #a78bfa;
+        }
+
+        .hero p {
+            color: #aab1c5;
+            max-width: 600px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            background: #7c3aed;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #6d28d9;
+            transform: translateY(-3px);
+        }
+
+        section {
+            padding: 80px 8%;
+            scroll-margin-top: 80px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 34px;
+            margin-bottom: 40px;
+        }
+
+        .section-title span {
+            color: #a78bfa;
+        }
+
+        .about-text {
+            max-width: 750px;
+            margin: auto;
+            text-align: center;
+            color: #b8bfd1;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #11182a;
+            border: 1px solid #252f49;
+            border-radius: 14px;
+            padding: 25px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #8b5cf6;
+        }
+
+        .card h3 {
+            color: #a78bfa;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #b8bfd1;
+        }
+
+        .contact {
+            text-align: center;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #0d1222;
+            color: #8992a8;
+            border-top: 1px solid #202943;
+        }
+
+        @media (max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                justify-content: center;
+                flex-wrap: wrap;
+                gap: 12px;
+            }
+
+            nav a {
+                font-size: 12px;
+            }
+
+            section {
+                padding: 60px 6%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">JUMATILLO.</div>
+
+        <nav>
+            <a href="#home" data-en="Home" data-uz="Bosh sahifa">Home</a>
+            <a href="#about" data-en="About" data-uz="Men haqimda">About</a>
+            <a href="#goals" data-en="Goals" data-uz="Maqsadlar">Goals</a>
+            <a href="#interests" data-en="Interests" data-uz="Qiziqishlar">Interests</a>
+            <a href="#favorites" data-en="Favorites" data-uz="Sevimlilar">Favorites</a>
+            <button class="language" onclick="changeLanguage()">UZ</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <h1 data-en="Hello, I'm <span>Jumatillo</span>"
+                data-uz="Salom, men <span>Jumatillo</span>">
+                Hello, I'm <span>Jumatillo</span>
+            </h1>
+
+            <p data-en="A student, a dreamer and a future entrepreneur. Welcome to my personal portfolio."
+               data-uz="O‘quvchi, orzulari katta inson va bo‘lajak tadbirkor. Shaxsiy portfolio saytimga xush kelibsiz.">
+                A student, a dreamer and a future entrepreneur.
+                Welcome to my personal portfolio.
+            </p>
+
+            <a href="#about" class="btn"
+               data-en="Discover More"
+               data-uz="Ko‘proq bilish">Discover More</a>
+        </section>
+
+        <section id="about">
+            <h2 class="section-title">
+                <span data-en="About" data-uz="Men">About</span>
+                <span data-en="Me" data-uz="haqimda">Me</span>
+            </h2>
+
+            <p class="about-text"
+               data-en="My name is Jumatillo. I am a student interested in business, technology, education and personal development. I enjoy learning English and mathematics. I believe that knowledge, creativity and hard work can create great opportunities."
+               data-uz="Mening ismim Jumatillo. Men biznes, texnologiya, ta’lim va shaxsiy rivojlanishga qiziqadigan o‘quvchiman. Ingliz tili va matematikani o‘rganishni yoqtiraman. Bilim, ijodkorlik va mehnat katta imkoniyatlar yaratishiga ishonaman.">
+                My name is Jumatillo. I am a student interested in business,
+                technology, education and personal development.
+            </p>
+        </section>
+
+        <section id="goals">
+            <h2 class="section-title">
+                <span data-en="My" data-uz="Mening">My</span>
+                <span data-en="Goals" data-uz="maqsadlarim">Goals</span>
+            </h2>
+
+            <div class="cards">
+                <div class="card">
+                    <h3>IELTS</h3>
+                    <p data-en="My target is to achieve an IELTS score of 7.0 or higher."
+                       data-uz="Maqsadim IELTS imtihonidan 7.0 yoki undan yuqori ball olish.">
+                       My target is IELTS 7.0+.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>SAT</h3>
+                    <p data-en="I am preparing to achieve a SAT score of 1400 or higher."
+                       data-uz="SAT imtihonidan 1400 yoki undan yuqori ball olishga intilaman.">
+                       My target is SAT 1400+.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>University</h3>
+                    <p data-en="I dream of studying at a top international university."
+                       data-uz="Nufuzli xalqaro universitetda tahsil olishni orzu qilaman.">
+                       Studying at a top university.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>Business</h3>
+                    <p data-en="My long-term dream is to build my own successful company."
+                       data-uz="Uzoq muddatli orzum — o‘z muvaffaqiyatli kompaniyamni yaratish.">
+                       Building my own company.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="interests">
+            <h2 class="section-title">
+                <span data-en="My" data-uz="Mening">My</span>
+                <span data-en="Interests" data-uz="qiziqishlarim">Interests</span>
+            </h2>
+
+            <div class="cards">
+                <div class="card">
+                    <h3>🎮 Gaming</h3>
+                    <p>eFootball, PUBG, CS2 and CS 1.6.</p>
+                </div>
+
+                <div class="card">
+                    <h3>⚽ Sports</h3>
+                    <p data-en="Playing football and volleyball, and watching football matches."
+                       data-uz="Futbol va voleybol o‘ynash, futbol uchrashuvlarini tomosha qilish.">
+                       Football, volleyball and football matches.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>🎬 Movies</h3>
+                    <p data-en="I enjoy fantasy and science-fiction movies."
+                       data-uz="Fantastika va ilmiy-fantastik filmlarni tomosha qilishni yoqtiraman.">
+                       Fantasy and science-fiction movies.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>📚 Learning</h3>
+                    <p data-en="Learning English and improving my knowledge."
+                       data-uz="Ingliz tilini o‘rganish va bilimlarimni oshirish.">
+                       English and personal development.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>🍿 Anime & Series</h3>
+                    <p data-en="Watching anime and interesting TV series."
+                       data-uz="Anime va qiziqarli seriallarni tomosha qilish.">
+                       Anime and TV series.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="favorites">
+            <h2 class="section-title">
+                <span data-en="My" data-uz="Mening">My</span>
+                <span data-en="Favorites" data-uz="sevimlilarim">Favorites</span>
+            </h2>
+
+            <div class="cards">
+                <div class="card">
+                    <h3>Actor</h3>
+                    <p>Robert Downey Jr.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Footballer</h3>
+                    <p>Lionel Messi</p>
+                </div>
+
+                <div class="card">
+                    <h3>Football Club</h3>
+                    <p>FC Barcelona</p>
+                </div>
+
+                <div class="card">
+                    <h3>Character</h3>
+                    <p>Iron Man — Tony Stark</p>
+                </div>
+
+                <div class="card">
+                    <h3>Movies & Series</h3>
+                    <p>Harry Potter, Sherlock Holmes, Doctor House.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <h2 class="section-title">
+                <span data-en="Find Me" data-uz="Meni">Find Me</span>
+                <span data-en="Online" data-uz="internetda">Online</span>
+            </h2>
+
+            <div class="card">
+                <h3>Instagram</h3>
+                <p>@alijonov_830</p>
+                <br>
+                <a class="btn"
+                   href="https://www.instagram.com/alijonov_830/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Visit Instagram
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2027 Jumatillo. All rights reserved.</p>
+        <p>Personal Portfolio | Global Launch 2027</p>
+    </footer>
+
+    <script>
+        let currentLanguage = "en";
+
+        function changeLanguage() {
+            const elements = document.querySelectorAll("[data-en]");
+            const button = document.querySelector(".language");
+
+            currentLanguage = currentLanguage === "en" ? "uz" : "en";
+
+            elements.forEach(function(element) {
+                element.innerHTML = element.getAttribute("data-" + currentLanguage);
+            });
+
+            button.textContent = currentLanguage === "en" ? "UZ" : "EN";
+            document.documentElement.lang = currentLanguage;
+        }
+    </script>
+
+</body>
+</html>
